@@ -1,0 +1,11 @@
+.DS_Store
+build/
+*.o
+*.elf
+*.bin
+*.uf2
+*.hex
+*.map
+.pio/
+.vscode/
+__pycache__/

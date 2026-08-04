@@ -1,0 +1,38 @@
+/*
+PicoPortal layout supplement, layered over the vendored dev.css (which is
+kept byte-for-byte upstream). dev.css leaves labels inline and inputs at
+their intrinsic width, which breaks down on narrow phone viewports — the
+exact place a captive portal is viewed. build_assets.py appends this file
+to the embedded stylesheet; preview.html links it separately.
+*/
+
+main {
+  max-width: 30rem;
+  margin: 0 auto;
+  padding: 0 1rem 2rem;
+}
+
+label {
+  display: block;
+  margin: 0.75rem 0 0.25rem;
+}
+
+input:not([type="checkbox"]):not([type="radio"]),
+select {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+fieldset {
+  margin-top: 1rem;
+  min-width: 0; /* fieldsets otherwise refuse to shrink below content width */
+}
+
+small {
+  display: block;
+  margin: 0.25rem 0 0.5rem;
+}
+
+button[type="submit"] {
+  margin-top: 1.25rem;
+}

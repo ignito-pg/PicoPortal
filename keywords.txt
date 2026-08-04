@@ -1,0 +1,43 @@
+#######################################
+# Syntax Coloring Map For PicoPortal
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+PicoPortal	KEYWORD1
+PicoPortalConfig	KEYWORD1
+PortalField	KEYWORD1
+PortalFieldType	KEYWORD1
+Submission	KEYWORD1
+StatusFn	KEYWORD1
+SaveFn	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+addField	KEYWORD2
+onStatus	KEYWORD2
+onSave	KEYWORD2
+run	KEYWORD2
+begin	KEYWORD2
+handle	KEYWORD2
+finished	KEYWORD2
+end	KEYWORD2
+networks	KEYWORD2
+wifiQr	KEYWORD2
+value	KEYWORD2
+has	KEYWORD2
+entries	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+Text	LITERAL1
+Password	LITERAL1
+Number	LITERAL1
+Toggle	LITERAL1
+Select	LITERAL1

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<!-- Static styling preview. PicoPortal.cpp is the source of truth. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Device Setup</title>
+  <link rel="stylesheet" href="./dev.css">
+  <link rel="stylesheet" href="./portal.css">
+</head>
+<body>
+  <main>
+    <h1>Device Setup</h1>
+    <form method="POST" action="/save">
+      <input type="hidden" name="csrf" value="preview">
+
+      <fieldset>
+        <legend>Wi-Fi network</legend>
+        <label for="ssid_select">Network</label>
+        <select id="ssid_select" name="ssid_select">
+          <option value="">Select a network&hellip;</option>
+          <option value="HomeNetwork" selected>HomeNetwork</option>
+          <option value="__other__">Other&hellip; (enter manually)</option>
+        </select>
+
+        <div id="ssid_manual_wrap" style="display: none">
+          <label for="ssid_manual">Network name (SSID)</label>
+          <input type="text" id="ssid_manual" name="ssid_manual" maxlength="32" autocomplete="off">
+        </div>
+
+        <label for="pass">Password</label>
+        <input type="password" id="pass" name="pass" autocomplete="off">
+        <small>Leave blank to join an open network.</small>
+      </fieldset>
+
+      <label for="interval">Update interval (s)</label>
+      <input type="text" inputmode="decimal" id="interval" name="interval" value="30">
+      <small>How often the device refreshes its data.</small>
+
+      <label for="beep">Beep on save</label>
+      <input type="checkbox" id="beep" name="beep" value="1" checked>
+      <input type="hidden" name="beep" value="0">
+
+      <button type="submit">Save</button>
+    </form>
+  </main>
+</body>
+</html>
